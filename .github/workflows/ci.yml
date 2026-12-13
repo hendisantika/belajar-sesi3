@@ -38,7 +38,7 @@ jobs:
 
       - name: Upload test reports
         if: always()
-        uses: actions/upload-artifact@v5
+        uses: actions/upload-artifact@v7
         with:
           name: test-reports
           path: |
@@ -48,7 +48,7 @@ jobs:
 
       - name: Upload JAR
         if: success()
-        uses: actions/upload-artifact@v5
+        uses: actions/upload-artifact@v7
         with:
           name: belajar-sesi3-jar
           path: target/*.jar
